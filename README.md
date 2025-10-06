@@ -21,3 +21,6 @@ Tools & Skills
 - **DAX (Data Analysis Expressions):** Custom KPIs and trend calculations.  
 - **Power BI Service + GitHub:** Version control and project publishing.  
 - **Data Source:** Netflix Movies and TV Shows Dataset (Kaggle, 2025).
+Author
+**Abhishek** 
+abhisheksrivatsa2@gmail.com
